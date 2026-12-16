@@ -107,6 +107,8 @@ public class ParenChecker {
 ## Output:
 
 
+<img width="363" height="130" alt="image" src="https://github.com/user-attachments/assets/7279ade1-8720-4543-be66-ce05e94609dd" />
+
 
 ## Result:
 Thus,the program correctly checks whether an input string has balanced parentheses using a stack.
