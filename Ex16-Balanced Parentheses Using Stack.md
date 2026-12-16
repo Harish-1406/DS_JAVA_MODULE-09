@@ -18,7 +18,7 @@ To write a Java program that verifies whether the parentheses (brackets) in an i
 6. Display the result.
 7. End the program.
 ## Program:
-```
+```c
 /*
 Program to verify whether the parentheses (brackets) in an input string are balanced
 Developed by: Harish P K
